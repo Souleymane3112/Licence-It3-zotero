@@ -1,0 +1,625 @@
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:z="http://www.zotero.org/namespaces/export#"
+ xmlns:dcterms="http://purl.org/dc/terms/"
+ xmlns:bib="http://purl.org/net/biblio#"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:link="http://purl.org/rss/1.0/modules/link/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:prism="http://prismstandard.org/namespaces/1.2/basic/">
+    <bib:Article rdf:about="#item_31">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Aubert</foaf:surname>
+                        <foaf:givenName>Marina</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_30"/>
+        <dc:title>Les applications XML dans les systèmes de publication des offres d’emploi</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_30">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/30/Aubert - Les applications XML dans les systèmes de publication des offres d’emploi.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://aubertm.me/wp-content/uploads/2022/02/les-applications-xml-dans-les-systemes-de-publication-des-offres-demploi-marina-aubert.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:18:53</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_33">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Clément</foaf:surname>
+                        <foaf:givenName>BENKADA</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Mauro</foaf:surname>
+                        <foaf:givenName>CHERUBINI</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Rafael</foaf:surname>
+                        <foaf:givenName>LALIVE</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_32"/>
+        <dc:title>Création d’outils numériques dédiés à la recherche d’emploi : comprendre les chômeurs pour les garder motivés</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_32">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/32/Clément et al. - Création d’outils numériques dédiés à la recherche d’emploi  comprendre les chômeurs pour les garde.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://wp.unil.ch/persuasivelab/files/2019/01/Final_MasterThesis_Cle%CC%81mentBenkada.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:20:29</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_35">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <link:link rdf:resource="#item_34"/>
+        <dc:title>Les offres d’emploi en ligne, nouvelle source de données sur le marché du travail :</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_34">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/34/Les offres d’emploi en ligne, nouvelle source de données sur le marché du travail .pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dares.travail-emploi.gouv.fr/sites/default/files/ed7db1ecec02433585a7654411102726/DE%20258%20Offres%20demploi%20en%20ligne.pdf</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:23:13</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_36">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/36/content.pdf"/>
+        <dc:title>HarounNouara.pdf</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://dspace.ummto.dz/server/api/core/bitstreams/f58d3049-2c48-4bac-98c2-9a6e86a240c0/content</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:41:58</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <z:Attachment rdf:about="#item_37">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/37/egc2014_atelier_FDC.pdf"/>
+        <dc:title>egc.asso.fr/wp-content/uploads/egc2014_atelier_FDC.pdf#page=34</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://www.egc.asso.fr/wp-content/uploads/egc2014_atelier_FDC.pdf#page=34</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:47:52</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_39">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ginon</foaf:surname>
+                        <foaf:givenName>Anne-Sophie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_38"/>
+        <dc:title>Du processus digital d'accompagnement du demandeur d'emploi au contrat d'engagement… Quand l'accompagnement devient un besoin pour tous</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_38">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/38/Ginon - Du processus digital d'accompagnement du demandeur d'emploi au contrat d'engagement… Quand l'accompa.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://shs.hal.science/halshs-05647986/document</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:49:01</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_43">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Pillon</foaf:surname>
+                        <foaf:givenName>Jean-Marie</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_42"/>
+        <dc:title>Des logiciels pour réunir l'offre et la demande de travail? Une vision adéquationniste qui oublie le travail des conseilleres et les déséquilibres du marché du travail</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_42">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/42/Pillon - Des logiciels pour réunir l'offre et la demande de travail Une vision adéquationniste qui oublie le.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://shs.hal.science/halshs-05648007/document</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 19:59:21</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="#item_45">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+           <bib:Journal></bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Fondeur</foaf:surname>
+                        <foaf:givenName>Yannick</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Minni</foaf:surname>
+                        <foaf:givenName>Claude</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_44"/>
+        <dc:title>Les canaux de (non) recrutement des chômeurs.</dc:title>
+        <z:language>fr</z:language>
+        <z:libraryCatalog>Zotero</z:libraryCatalog>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_44">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/44/Fondeur et Minni - Les canaux de (non) recrutement des chômeurs..pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://d1wqtxts1xzle7.cloudfront.net/76294913/doc_num-libre.pdf?1639515310=&amp;response-content-disposition=inline%3B+filename%3DLes_canaux_de_non_recrutement_des_chomeu.pdf&amp;Expires=1793653556&amp;Signature=VROTzrciZ34srMpRd7VjjD0QT2fzEklRBSAEPMIf7NGPK2MvRbXejxjWQeNwuZJLAdAdDgeqqn2OmeTEy1RddB4aZf9PHDpP36usOtuQz~DaXONZaHY9PYX95Zgo9bmCAffAWd-8BOr2kuXX6rgak-pETfIxLmkpx123hgAmTgfDDboR18728dpbyk78yljUldHdIigpjeHMuThd18mZXmgDj37DfcXvcQrtuuVjDZOztjSJih--b8kFJOansqikTeZmAnCCGK8yG11dDVOA5wZ~mC23qckp-FGIfQdYAc5LPTyMdEw3p-YgKPNEZXpRcWtkZuwQbrlqgnS13ECwyw__&amp;Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 20:06:15</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ieeexplore.ieee.org/document/9050550">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2169-3536"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Obaid</foaf:surname>
+                        <foaf:givenName>Iqra</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Farooq</foaf:surname>
+                        <foaf:givenName>Muhammad Shoaib</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Abid</foaf:surname>
+                        <foaf:givenName>Adnan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_48"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Bibliographies</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>employee engagement</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>employee training</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Games</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Gamification</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>gaming elements</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Organizations</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>recruitment</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Recruitment</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Systematics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Taxonomy</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Training</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Gamification for Recruitment and Job Training: Model, Taxonomy, and Challenges</dc:title>
+        <dcterms:abstract>The recruitment, engagement, and training of the employees are among the core and critical roles for running an organization successfully. Gamification has been proven to be a promising tool that offers many innovative solutions for various domains. This study presents a systematic literature review (SLR) of research studies involving gamification for recruitment, engagement, and training of employees. The SLR has been synthesized by reviewing carefully selected research studies published between 2014 and 2019 in well-reputed venues. Apart from reviewing the state-of-the-art studies on gamified solutions for recruiting and job training problems, a taxonomy of gaming elements based on the context of use in different environments has also been proposed. Similarly, the gamification model to develop gamified solutions to problems has also been presented. Lastly, the research gaps in terms of open issues have been presented to provide future directions for the researchers in the area of gamified solutions for recruitment and job training.</dcterms:abstract>
+        <dc:date>2020</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://ieeexplore.ieee.org/document/9050550</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 20:13:35</dcterms:dateSubmitted>
+        <z:shortTitle>Gamification for Recruitment and Job Training</z:shortTitle>
+        <z:libraryCatalog>IEEE Xplore</z:libraryCatalog>
+        <bib:pages>65164-65178</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2169-3536">
+        <dc:identifier>DOI 10.1109/ACCESS.2020.2984178</dc:identifier>
+        <prism:volume>8</prism:volume>
+        <dc:title>IEEE Access</dc:title>
+        <dc:identifier>ISSN 2169-3536</dc:identifier>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_48">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/48/Obaid et al. - 2020 - Gamification for Recruitment and Job Training Model, Taxonomy, and Challenges.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&amp;arnumber=9050550&amp;ref=</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 20:13:52</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="https://ieeexplore.ieee.org/document/10305073">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.1109/ACCESS.2023.3329576</dc:identifier>
+                <prism:volume>11</prism:volume>
+                <dc:title>IEEE Access</dc:title>
+                <dc:identifier>ISSN 2169-3536</dc:identifier>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Ashrafi</foaf:surname>
+                        <foaf:givenName>Saeed</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Majidi</foaf:surname>
+                        <foaf:givenName>Babak</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Akhtarkavan</foaf:surname>
+                        <foaf:givenName>Ehsan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Hajiagha</foaf:surname>
+                        <foaf:givenName>Seyed Hossein Razavi</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_50"/>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Recruitment</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Artificial neural networks</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>deep neural networks</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Employment</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Engineering profession</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Job recommender system</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>learning path recommender</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>natural language processing</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Natural language processing</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Pandemics</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Recommender systems</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Remuneration</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>Resumes</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Efficient Resume-Based Re-Education for Career Recommendation in Rapidly Evolving Job Markets</dc:title>
+        <dcterms:abstract>The impact of the COVID-19 pandemic and the introduction of artificial intelligence-based tools created significant job losses across various sectors in all countries around the world. A large portion of these job losses is permanent. Furthermore, the hidden unemployment numbers are higher than currently reported and the impact of Generative Pretrained Transformer (GPT) based tools will further increase the unemployed population in the coming years. Most businesses are likely to experience significant disruptions to their business-as-usual operations and will face business underperformance for long periods. To ensure business continuity and a smooth recovery process following severe disruptions, it is crucial to establish a recovery strategy. To provide enough workforce for the recovery strategy of various businesses, a large-scale rapid re-education of the workforce is required. Intelligent and virtual workplaces will replace traditional offices in various sectors in the upcoming years and many low-skilled jobs are in danger of being permanently lost. In this paper, an artificial intelligence-based framework for rapid work-skill re-education for evolving markets named Career-gAIde is presented. The proposed framework uses automatic analysis of the job resume of the workers for recommendations of a suitable new job with a higher salary and the best rapid re-education path toward that job. Custom build deep neural networks based on CNN-Random along with customized natural language processing tools are designed for large-scale automatic recommendation of a personalized education and career path to each job seeker. The proposed work is focused on software engineering job search and resume upgrades. There is also a book recommendation module for obtaining the knowledge of job seekers. Precision criteria were used to evaluate the job offer recommendations and the proposed framework achieves 67% in this measure. The Recall criteria were used to assess the required skills, with results of 84% and 79%, respectively. The experimental results show that the proposed framework can provide a solution for rapid work-skill re-adjustment for large-scale workforces.</dcterms:abstract>
+        <dc:date>2023</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ieeexplore.ieee.org/document/10305073</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:19:38</dcterms:dateSubmitted>
+        <z:libraryCatalog>IEEE Xplore</z:libraryCatalog>
+        <bib:pages>124350-124367</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_50">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/50/Ashrafi et al. - 2023 - Efficient Resume-Based Re-Education for Career Recommendation in Rapidly Evolving Job Markets.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&amp;arnumber=10305073&amp;ref=</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:19:52</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Document rdf:about="https://jit.ndhu.edu.tw/article/view/2608">
+        <z:itemType>webpage</z:itemType>
+        <dcterms:isPartOf>
+           <z:Website></z:Website>
+        </dcterms:isPartOf>
+        <dc:title>Design and Research of Intelligent Screening System for Graduate Recruitment Based on Big Data Assisted Ontology-based Blockchain Design | Guo | Journal of Internet Technology</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+               <rdf:value>https://jit.ndhu.edu.tw/article/view/2608</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:56:09</dcterms:dateSubmitted>
+    </bib:Document>
+    <bib:Article rdf:about="https://journals.ipsintelligentsia.com/int/index.php/JAICAS/article/view/83">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf>
+            <bib:Journal>
+                <dc:identifier>DOI 10.54117/dr771444</dc:identifier>
+                <prism:volume>1</prism:volume>
+                <dc:title>Journal of Artificial Intelligence, Computation and Applied Sciences</dc:title>
+                <prism:number>1</prism:number>
+            </bib:Journal>
+        </dcterms:isPartOf>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Okeke</foaf:surname>
+                        <foaf:givenName>O. C.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Nwoha</foaf:surname>
+                        <foaf:givenName>J. O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>Nwaoha</foaf:surname>
+                        <foaf:givenName>S. O.</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_53"/>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Applicant Screening</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>E-Recruitment</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Electoral Ad-Hoc Staff</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>MySQL</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Object-Oriented Analysis and Design</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Online Assessment</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+           <z:AutomaticTag><rdf:value>PHP</rdf:value></z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Recruitment Information System</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:subject>
+            <z:AutomaticTag>
+               <rdf:value>Web-Based System</rdf:value>
+            </z:AutomaticTag>
+        </dc:subject>
+        <dc:title>Design and Implementation of a Web-Based E-Recruitment Support System for Electoral Ad-Hoc Staff in Nigeria</dc:title>
+        <dcterms:abstract>The recruitment of electoral ad-hoc personnel is a large-scale and time-sensitive activity that requires effective applicant registration, screening, assessment, information management, and communication. Conventional recruitment procedures involving physical forms and manual processing can create difficulties in applicant-data management, geographical accessibility, processing, and candidate assessment. This study presents the design and implementation of a web-based e-recruitment support system for electoral ad-hoc staff. The proposed system integrates applicant registration, online application, centralized applicant-data management, eligibility screening, online assessment, application-status management, and attestation-letter generation within a unified platform. An Object-Oriented Analysis and Design Methodology (OOADM) was adopted for system analysis and development. The system was implemented using HTML, CSS, JavaScript, PHP, and MySQL. Its architecture comprises an applicant interface, administrative interface, authentication component, screening engine, assessment component, notification mechanism, document-generation component, and centralized database. A rule-based assessment mechanism was implemented to determine applicant qualification using a predefined 50% score threshold. The implemented system was subjected primarily to functional and system-level testing, focusing on applicant registration, application processing, eligibility screening, assessment computation, data storage, status management, and attestation-letter generation. The results demonstrated that the major functional components operated according to their specified requirements. The study demonstrates the technical feasibility of integrating electoral ad-hoc staff recruitment activities into a centralized web-based platform and provides a foundation for subsequent large-scale field evaluation and operational deployment.</dcterms:abstract>
+        <dc:date>2026-10-18</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.ipsintelligentsia.com/int/index.php/JAICAS/article/view/83</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:57:17</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>journals.ipsintelligentsia.com</z:libraryCatalog>
+        <dc:rights>Copyright (c) 2026 Journal of Artificial Intelligence, Computation and Applied Sciences</dc:rights>
+        <bib:pages>1-13</bib:pages>
+    </bib:Article>
+    <z:Attachment rdf:about="#item_53">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/53/Okeke et al. - 2026 - Design and Implementation of a Web-Based E-Recruitment Support System for Electoral Ad-Hoc Staff in.pdf"/>
+        <dc:title>Full Text PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://journals.ipsintelligentsia.com/int/index.php/JAICAS/article/download/83/68</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:57:22</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+    <bib:Article rdf:about="http://ccsarchive.org/archive/volume1/number1/ccs-2016-251-13">
+        <z:itemType>journalArticle</z:itemType>
+        <dcterms:isPartOf rdf:resource="urn:issn:2456-3692"/>
+        <bib:authors>
+            <rdf:Seq>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>D. G.</foaf:surname>
+                        <foaf:givenName>Amusan</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+                <rdf:li>
+                    <foaf:Person>
+                        <foaf:surname>M. O.</foaf:surname>
+                        <foaf:givenName>Oyediran</foaf:givenName>
+                    </foaf:Person>
+                </rdf:li>
+            </rdf:Seq>
+        </bib:authors>
+        <link:link rdf:resource="#item_54"/>
+        <dc:title>Development of Efficient E-Recruitment System for University Staff in Nigeria</dc:title>
+        <dcterms:abstract>The development of e-recruitment system is web-based tool used in order to reduce communication gap between job seekers and employers. E-recruitment, also known as online recruitment, is the practice of using technology and in particular Web-based resources for tasks involved with finding, attracting, assessing, interviewing and hiring new personnel. Most of the existing mode of recruitment (manual recruitment) takes much time in processing the application form, existing system will not automatically send feedback to all applicant whose meet up with the job requirement but with the help of the developed system there is reduction in time to process the application form and there is automatic feedback from the employer to the job seeker that meet up with requirement. The objective of this work is to developed an efficient e-recruitment system capable of managing all stages of the e- recruitment process, including multi-job posting, agency channel management and candidate filtering to identify the most relevant candidates.</dcterms:abstract>
+        <dc:date>2016-05-24</dc:date>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>http://ccsarchive.org/archive/volume1/number1/ccs-2016-251-13</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:57:48</dcterms:dateSubmitted>
+        <z:language>en</z:language>
+        <z:libraryCatalog>DOI.org (Crossref)</z:libraryCatalog>
+        <bib:pages>10-14</bib:pages>
+    </bib:Article>
+    <bib:Journal rdf:about="urn:issn:2456-3692">
+        <dc:identifier>DOI 10.22632/ccs-2016-251-13</dc:identifier>
+        <prism:volume>1</prism:volume>
+        <dc:title>Circulation in Computer Science</dc:title>
+        <dc:identifier>ISSN 2456-3692</dc:identifier>
+        <prism:number>1</prism:number>
+        <dcterms:alternative>CCS Archive</dcterms:alternative>
+    </bib:Journal>
+    <z:Attachment rdf:about="#item_54">
+        <z:itemType>attachment</z:itemType>
+        <z:path rdf:resource="files/54/D. G. et M. O. - 2016 - Development of Efficient E-Recruitment System for University Staff in Nigeria.pdf"/>
+        <dc:title>PDF</dc:title>
+        <dc:identifier>
+            <dcterms:URI>
+                <rdf:value>https://d1wqtxts1xzle7.cloudfront.net/47399600/Pub_3-libre.pdf?1469098234=&amp;response-content-disposition=inline%3B+filename%3DDevelopment_of_Efficient_E_Recruitment_S.pdf&amp;Expires=1793660260&amp;Signature=Qpk20B1RWZRIcS8JQTWz2rpi7~3Wk~3YhtvpdQKqiCSm6TEuaVtGKt1d6yVKvT-PkUiKDbrTy4f1FwnmkRnxi5JCWrE2ZMHLLIqZU-ukZp285SjUBEZC4vAaB0sxq9PP5msiUnWLBpqdo1jpnjWVPhWvwAUZz6Oemv-GS1WFPuHmbK4nPu3WshZRYe0uU2cT-V-b1rMXVj-wqa-BGW1FLukVt02hVWs7hdwh3L~NEPdjqpstSGKhHdklBuYNg~9GQ~ZEsUxmu7ZxSaHA-0aH0Ojcg09~Ix8YXgxLDdmCVBrWiM-pvjw~zTgLpw4EbAJCYuA1MEoBBrq~H8GyfDMc2w__&amp;Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA</rdf:value>
+            </dcterms:URI>
+        </dc:identifier>
+        <dcterms:dateSubmitted>2026-11-02 21:57:40</dcterms:dateSubmitted>
+        <z:linkMode>1</z:linkMode>
+        <link:type>application/pdf</link:type>
+    </z:Attachment>
+</rdf:RDF>
